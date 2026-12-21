@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "neuroframe",
+  "account_id": "44dd9bdd72b3e9059e26678dd831e0c0",
+  "compatibility_date": "2026-09-06",
+  "assets": { "directory": "./apps/web/out", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "neuroframe.jisong.dev", "custom_domain": true }],
+  "workers_dev": true
+}
